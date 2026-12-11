@@ -1,5 +1,5 @@
 # EX No.5.1.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
-## DATE:
+## DATE: 23/11/2026
 
 ## AIM: 
 To create orthographic view of given 3D model
@@ -20,13 +20,13 @@ Select sketch option and choose create sketch
 
 ### STEP-3: 
 1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
+2. Apply finish sketch
 
 ### STEP-4:
- Use the extrude option to convert the 2D to 3D.
+Use the extrude option to convert the 2D to 3D. 
 
 ### STEP-5:
-Switch to drawing mode from design mode 
+Switch to drawing mode from design mode
           
 ### STEP-6:
 1. Select the base view and position the model to project from base view 
@@ -36,6 +36,7 @@ Switch to drawing mode from design mode
 ![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
 
 ## OUTPUT
+<img width="1082" height="778" alt="Screenshot 2026-12-11 172259" src="https://github.com/user-attachments/assets/cb2ab961-d389-4857-94b8-c7a6aa8c8ef2" />
 
 
 ## RESULT:
